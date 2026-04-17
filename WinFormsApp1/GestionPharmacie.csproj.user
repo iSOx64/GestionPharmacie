@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AddEditClientDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddEditFournisseurDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddEditMedicamentDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="App.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clients.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Commandes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Connexion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Factures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fournisseurs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Inscription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Medicament.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NouvelleCommandeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\factures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:factures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\connexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:connexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\connexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:connexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\alertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:alertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\clients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:clients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\commandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:commandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\medicament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:medicament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\factures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:factures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\commandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:commandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\nouvellecommandedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:nouvellecommandedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\fournisseurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:fournisseurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\historylogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:historylogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\addeditmedicamentdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:addeditmedicamentdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|c:\\users\\abdo\\desktop\\c#\\x\\x - copy (3) - copy\\winformsapp1\\medicament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:medicament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\addeditclientdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:addeditclientdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\addeditfournisseurdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D116396-0E0A-B587-269B-D1084876CFCD}|GestionPharmacie.csproj|solutionrelative:addeditfournisseurdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:34:58.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Clients.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Clients.cs",
+              "RelativeDocumentMoniker": "Clients.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Clients.cs [Design]",
+              "RelativeToolTip": "Clients.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:30:40.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Database.cs",
+              "RelativeDocumentMoniker": "Database.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Database.cs",
+              "RelativeToolTip": "Database.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwDwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:00.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AlertService.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AlertService.cs",
+              "RelativeDocumentMoniker": "AlertService.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AlertService.cs",
+              "RelativeToolTip": "AlertService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:09:17.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AuthService.cs",
+              "RelativeDocumentMoniker": "AuthService.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AuthService.cs",
+              "RelativeToolTip": "AuthService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:09:18.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\App.cs",
+              "RelativeDocumentMoniker": "App.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\App.cs [Design]*",
+              "RelativeToolTip": "App.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:16:40.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\App.cs",
+              "RelativeDocumentMoniker": "App.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\App.cs",
+              "RelativeToolTip": "App.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAWwLwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:39:41.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Connexion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Connexion.cs",
+              "RelativeDocumentMoniker": "Connexion.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Connexion.cs [Design]",
+              "RelativeToolTip": "Connexion.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:34:58.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Connexion.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Connexion.cs",
+              "RelativeDocumentMoniker": "Connexion.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Connexion.cs",
+              "RelativeToolTip": "Connexion.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:41:36.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Factures.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Factures.cs",
+              "RelativeDocumentMoniker": "Factures.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Factures.cs [Design]",
+              "RelativeToolTip": "Factures.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:01.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Commandes.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Commandes.cs",
+              "RelativeDocumentMoniker": "Commandes.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Commandes.cs",
+              "RelativeToolTip": "Commandes.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAwwLQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:27:13.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Medicament.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Medicament.cs",
+              "RelativeDocumentMoniker": "Medicament.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Medicament.cs [Design]",
+              "RelativeToolTip": "Medicament.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:42:54.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Inscription.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Inscription.cs",
+              "RelativeDocumentMoniker": "Inscription.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Inscription.cs [Design]",
+              "RelativeToolTip": "Inscription.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:03.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Factures.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Factures.cs",
+              "RelativeDocumentMoniker": "Factures.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Factures.cs",
+              "RelativeToolTip": "Factures.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAewHoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T18:54:49.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NouvelleCommandeDialog.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\NouvelleCommandeDialog.cs",
+              "RelativeDocumentMoniker": "NouvelleCommandeDialog.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\NouvelleCommandeDialog.cs [Design]",
+              "RelativeToolTip": "NouvelleCommandeDialog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:50:29.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Commandes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Commandes.cs",
+              "RelativeDocumentMoniker": "Commandes.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Commandes.cs [Design]",
+              "RelativeToolTip": "Commandes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:31:47.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Fournisseurs.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Fournisseurs.cs",
+              "RelativeDocumentMoniker": "Fournisseurs.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Fournisseurs.cs [Design]",
+              "RelativeToolTip": "Fournisseurs.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:05.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HistoryLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\HistoryLogger.cs",
+              "RelativeDocumentMoniker": "HistoryLogger.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\HistoryLogger.cs",
+              "RelativeToolTip": "HistoryLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T18:55:26.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddEditMedicamentDialog.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditMedicamentDialog.cs",
+              "RelativeDocumentMoniker": "AddEditMedicamentDialog.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditMedicamentDialog.cs [Design]",
+              "RelativeToolTip": "AddEditMedicamentDialog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:06.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Medicament.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Medicament.cs",
+              "RelativeDocumentMoniker": "Medicament.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Medicament.cs",
+              "RelativeToolTip": "Medicament.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIAwwC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:21:25.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Inscription.cs",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Inscription.cs",
+              "RelativeDocumentMoniker": "Inscription.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\Inscription.cs",
+              "RelativeToolTip": "Inscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:43:22.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddEditClientDialog.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditClientDialog.cs",
+              "RelativeDocumentMoniker": "AddEditClientDialog.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditClientDialog.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditClientDialog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:09.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddEditFournisseurDialog.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Abdo\\Desktop\\C#\\x\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditFournisseurDialog.cs",
+              "RelativeDocumentMoniker": "AddEditFournisseurDialog.cs",
+              "ToolTip": "C:\\Users\\Abdo\\Desktop\\C#\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditFournisseurDialog.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\x - Copy (3) - Copy\\WinFormsApp1\\AddEditFournisseurDialog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:07.861Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
